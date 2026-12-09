@@ -1,5 +1,5 @@
 streamlit
-pandaa
+pandas
 numpy
 scikit-learn
 joblib
